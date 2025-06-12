@@ -9,3 +9,5 @@ const awardSchema = new mongoose.Schema({
 const Award = mongoose.model('Award', awardSchema);
 
 export default Award;
+
+

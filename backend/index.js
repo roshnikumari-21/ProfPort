@@ -1,18 +1,18 @@
 import express from 'express';
 import dotenv from 'dotenv';
-import cors from 'cors'; // Corrected import
+import cors from 'cors'; 
 import connectDB from './config/db.js';
 import bodyParser from 'body-parser';
 import awardRoutes from './routes/Award.js';
 import blogRoutes from './routes/Blog.js';
-import conferenceRoutes from './routes/Conference.js'; // Added .js extension to be consistent
-import projectRoutes from './routes/project.js'; // Added .js extension to be consistent
-import mediaRoutes from './routes/Media.js'; // Added .js extension to be consistent
-import experienceRoutes from './routes/Experience.js'; // Added .js extension to be consistent
+import conferenceRoutes from './routes/Conference.js'; 
+import projectRoutes from './routes/project.js'; 
+import mediaRoutes from './routes/Media.js'; 
+import experienceRoutes from './routes/Experience.js'; 
 import userRoutes from './routes/User.js';
 
 dotenv.config();
-connectDB();
+connectDB();         //first establish the connection with mongoDB
 
 const app = express();
 app.use(express.json());
@@ -32,7 +32,7 @@ app.use('/api/user', userRoutes);
 
 // Ping route
 app.get('/ping', (req, res) => {
-  res.send('PONG');
+  res.send('PONG');                     //just to check if server is running
 });
 
 // Global error handler

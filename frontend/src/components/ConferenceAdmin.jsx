@@ -1,9 +1,9 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import axios from "axios";
 
 const ConferenceAdmin = () => {
-  const [conferences, setConferences] = useState([]);
-  const [newConference, setNewConference] = useState({
+  const [conferences, setConferences] = useState([]);      // array
+  const [newConference, setNewConference] = useState({     // object
     name: "",
     location: "",
     date: "",

@@ -1,4 +1,3 @@
-
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
@@ -40,14 +39,13 @@ createRoot(document.getElementById("root")).render(
             <Route path="experience" element={<Experience />} />
             <Route path="protected" element={<Password />} />
 
-           
             <Route path="admin" element={<Protected />}>
               <Route index element={<Admin />} />
               <Route path="projects" element={<ProjectsAdmin />} />
               <Route path="awards" element={<AwardsAdmin />} />
               <Route path="experiences" element={<ExperiencesAdmin />} />
-              <Route path="profile" element={<ProfileAdmin/>} />
-              
+              <Route path="profile" element={<ProfileAdmin />} />
+
               <Route path="media" element={<MediaAdmin />} />
               <Route path="conference" element={<ConferenceAdmin />} />
               <Route path="blogs" element={<BlogsAdmin />} />
@@ -58,4 +56,3 @@ createRoot(document.getElementById("root")).render(
     </AuthProvider>
   </StrictMode>
 );
-

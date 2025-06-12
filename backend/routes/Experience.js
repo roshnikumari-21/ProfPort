@@ -4,7 +4,7 @@ const router = express.Router();
 
 router.post("/", async (req, res) => {
   try {
-    const { title, institution, location, startYear, endYear, responsibilities } = req.body;
+    const { title, institution, location, startYear, endYear, responsibilities } = req.body;  //destructuring
 
     const newExperience = new Experience({
       title,

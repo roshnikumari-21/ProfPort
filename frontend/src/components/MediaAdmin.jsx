@@ -1,11 +1,11 @@
-import React, { useState, useEffect } from "react";
+import  { useState, useEffect } from "react";
 import axios from "axios";
 
 const MediaAdmin = () => {
-  const [media, setMedia] = useState([]);
+  const [media, setMedia] = useState([]);       //array
   const [file, setFile] = useState(null);
-  const [caption, setCaption] = useState("");
-  const [loading, setLoading] = useState(false);
+  const [caption, setCaption] = useState("");    //string
+  const [loading, setLoading] = useState(false);    //boolean
 
   useEffect(() => {
     fetchMedia();

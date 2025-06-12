@@ -1,7 +1,5 @@
 
-
-
-import React, { useState, useEffect } from "react";
+import  { useState, useEffect } from "react";
 import axios from "axios";
 
 const BlogsAdmin = () => {
@@ -20,7 +18,6 @@ const BlogsAdmin = () => {
   const fetchBlogs = async () => {
     try {
       const response = await axios.get(`${import.meta.env.VITE_BACKEND_URL}/api/blogs`);
-
       setBlogs(response.data);
     } catch (error) {
       console.error("Error fetching blogs:", error);

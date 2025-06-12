@@ -48,7 +48,7 @@ const Award = () => {
                     <i className="fas fa-regular fa-calendar me-2"></i> {award.year}
                   </h6>
                   <p className="card-text">{award.description}</p>
-                  {/* <button className="btn btn-primary">View Details</button> */}
+                  
                 </div>
               </div>
             </div>

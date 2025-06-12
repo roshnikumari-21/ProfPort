@@ -1,7 +1,7 @@
 
 
 
-import React, { useState, useEffect } from "react";
+import  { useState, useEffect } from "react";
 import axios from "axios";
 
 const Blog = () => {
@@ -43,7 +43,7 @@ const Blog = () => {
     <div className="container mt-4">
       <h1 className="text-center my-3">Blog Posts</h1>
 
-      {/* Search Input */}
+      
       <div className="mb-3 input-group">
         <span className="input-group-text">
           <i className="fas fa-search"></i>

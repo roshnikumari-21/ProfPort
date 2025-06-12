@@ -1,6 +1,6 @@
 
 
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import axios from "axios";
 
 const AdminProfile = () => {
@@ -136,7 +136,7 @@ const AdminProfile = () => {
         </div>
       )}
 
-      {/* If no user exists, show Create User Form */}
+     
       {!userExists ? (
         <>
           {["name", "email", "phone", "position", "about", "password"].map((field) => (
@@ -168,7 +168,7 @@ const AdminProfile = () => {
         </>
       ) : (
         <>
-          {/* Update Forms (existing user) */}
+          {/* Update Forms ( for existing user) */}
           {["name", "email", "phone", "position", "about", "password"].map((field) => (
             <form
               key={field}

@@ -11,7 +11,7 @@ export const uploadMedia = async (req, res) => {
 
     // Upload to Cloudinary
     const result = await cloudinary.uploader.upload(filePath, {
-      resource_type: "auto", // handles both images and videos
+      resource_type: "auto", // handles both images and videos,automatically detects
       folder: "mediaUploads",
     });
 

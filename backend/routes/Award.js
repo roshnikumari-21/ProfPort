@@ -1,6 +1,6 @@
 import express from "express";
 import Award from "../models/award.js";
-const router = express.Router();
+const router = express.Router();       //for handling routes
 
 router.get("/", async (req, res) => {
   try {
@@ -23,7 +23,7 @@ router.post("/", async (req, res) => {
 
 router.put("/:id", async (req, res) => {
   try {
-    const updatedAward = await Award.findByIdAndUpdate(
+    const updatedAward = await Award.findByIdAndUpdate(    //mongoose method-->findbyidandupdate
       req.params.id,
       req.body,
       { new: true }

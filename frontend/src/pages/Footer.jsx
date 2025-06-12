@@ -1,9 +1,7 @@
 
-
-
-import React from "react";
 import { Link } from "react-router-dom"; // Import Link for navigation
 import { FaFacebook, FaTwitter, FaLinkedin, FaTelegram, FaEnvelope } from "react-icons/fa"; // Import social media icons
+
 
 function Footer() {
   return (
@@ -11,7 +9,7 @@ function Footer() {
       <div className="container p-4">
         <div className="row">
 
-          {/* Quick Links Section */}
+         
           <div className="col-lg-4 col-md-6 mb-4">
             <h5 className="text-uppercase">Quick Links</h5>
             <ul className="list-unstyled">
@@ -24,7 +22,6 @@ function Footer() {
             </ul>
           </div>
 
-          {/* Contact Section */}
           <div className="col-lg-4 col-md-6 mb-4">
             <h5 className="text-uppercase">Contact</h5>
             <p><FaEnvelope /> Email: dk.sharma@nitjsr.ac.in</p>
@@ -38,10 +35,10 @@ function Footer() {
             </div>
           </div>
 
-          {/* About Section */}
+          
           <div className="col-lg-4 col-md-12 mb-4">
             <h5 className="text-uppercase">About</h5>
-            <p>This portfolio showcases research, projects, and achievements of Dr. D.K Sharma. Stay updated with the latest publications and contributions.</p>
+            <p>This portfolio showcases research, projects, and achievements of Professor. Stay updated with the latest publications and contributions.</p>
           </div>
 
         </div>
@@ -49,7 +46,7 @@ function Footer() {
 
       {/* Copyright Section */}
       <div className="text-center p-3 bg-secondary">
-        © 2024 Professor Portfolio | All Rights Reserved
+        © 2025 Professor Portfolio | All Rights Reserved
       </div>
     </footer>
   );

@@ -9,7 +9,7 @@ const router = express.Router();
 // Get All Blogs
 router.get('/', async (req, res) => {
   try {
-    const blogs = await Blog.find().sort({ createdAt: -1 });
+    const blogs = await Blog.find().sort({ createdAt: -1 });   //descending order (newest first).
     res.status(200).json(blogs);
   } catch (err) {
     console.error("Error fetching blogs:", err);
@@ -21,7 +21,6 @@ router.get('/', async (req, res) => {
 router.post('/', upload.single('image'), cloudinaryUpload, async (req, res) => {
   try {
     const { title, content } = req.body;
-
     const newBlog = new Blog({
       title,
       content,
@@ -29,7 +28,7 @@ router.post('/', upload.single('image'), cloudinaryUpload, async (req, res) => {
       publicId: req.filePublicId || null,
     });
 
-    await newBlog.save();
+    await newBlog.save();     //save in mongodb database
     res.status(201).json(newBlog);
   } catch (err) {
     console.error('Error creating blog:', err);
@@ -46,7 +45,7 @@ router.put('/:id', upload.single('image'), cloudinaryUpload, async (req, res) =>
   }
 
   try {
-    const blog = await Blog.findById(id);
+    const blog = await Blog.findById(id);    //here, blog is mongoose document object
     if (!blog) return res.status(404).json({ error: 'Blog not found' });
 
     blog.title = req.body.title || blog.title;
